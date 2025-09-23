@@ -1,0 +1,42 @@
+﻿<Window x:Class="Jogodecombinacao.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Jogodecombinacao"
+        mc:Ignorable="d"
+        Title="Jogodecombinacao" Height="450" Width="400">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="100*"/>
+            <ColumnDefinition Width="100*"/>
+            <ColumnDefinition Width="100*"/>
+            <ColumnDefinition Width="100*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100*"/>
+            <RowDefinition Height="100*"/>
+            <RowDefinition Height="100*"/>
+            <RowDefinition Height="100*"/>
+            <RowDefinition Height="50*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Name="textblock00"  Grid.Row="0" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" TextWrapping="Wrap"  Text="?"  RenderTransformOrigin="0.489,0.353" Margin="23,0,0,0"/>
+        <TextBlock Name="textblock10"  Grid.Row="0" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,40,0,0" TextWrapping="Wrap"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock20"  Grid.Row="0" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,43,0,0" TextWrapping="Wrap"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock30"  Grid.Row="0" Grid.Column="3" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,46,0,0" TextWrapping="Wrap"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock01"  Grid.Row="1" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" TextWrapping="Wrap" RenderTransformOrigin="0.489,0.353" ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock11"  Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,44,0,0" TextWrapping="Wrap" ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock21"  Grid.Row="1" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,44,0,0" TextWrapping="Wrap"  ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock31"  Grid.Row="1" Grid.Column="3" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,44,0,0" TextWrapping="Wrap"  ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock02"  Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="12,0,0,0" TextWrapping="Wrap" Width="72"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock12"  Grid.Row="2" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,35,0,0" TextWrapping="Wrap" ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock22"  Grid.Row="2" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="40,0,0,0" TextWrapping="Wrap" ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock32"  Grid.Row="2" Grid.Column="3" HorizontalAlignment="Center" VerticalAlignment="Center" TextWrapping="Wrap" ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock03"  Grid.Row="3" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="35,34,0,0"  TextWrapping="Wrap" ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock13"  Grid.Row="3" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="40,42,0,0"  TextWrapping="Wrap"><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock23"  Grid.Row="3" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="25,50,0,0" TextWrapping="Wrap" ><Run Language="pt-br" Text="?"/></TextBlock>
+        <TextBlock Name="textblock33"  Grid.Row="3" Grid.Column="3" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,49,0,0"  TextWrapping="Wrap" ><Run Language="pt-br" Text="?"/></TextBlock>
+
+
+    </Grid>
+</Window>
